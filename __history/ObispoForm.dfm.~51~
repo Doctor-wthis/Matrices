@@ -1,0 +1,148 @@
+object Form1: TForm1
+  Left = 0
+  Top = 0
+  Caption = 'Matrices'
+  ClientHeight = 463
+  ClientWidth = 725
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -12
+  Font.Name = 'Segoe UI'
+  Font.Style = []
+  Menu = MainMenu1
+  Position = poDesigned
+  OnCreate = FormCreate
+  TextHeight = 15
+  object Label1: TLabel
+    Left = 616
+    Top = 144
+    Width = 73
+    Height = 25
+    AutoSize = False
+  end
+  object GridCarga: TStringGrid
+    Left = 144
+    Top = 16
+    Width = 393
+    Height = 185
+    ColCount = 1
+    FixedCols = 0
+    RowCount = 1
+    FixedRows = 0
+    Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goEditing, goTabs, goFixedRowDefAlign]
+    TabOrder = 0
+  end
+  object Hscroll: TScrollBar
+    Left = 144
+    Top = 207
+    Width = 393
+    Height = 17
+    PageSize = 0
+    TabOrder = 1
+    OnChange = HscrollChange
+  end
+  object Vscroll: TScrollBar
+    Left = 543
+    Top = 16
+    Width = 17
+    Height = 185
+    Kind = sbVertical
+    PageSize = 0
+    TabOrder = 2
+    OnChange = VscrollChange
+  end
+  object GridDescarga: TStringGrid
+    Left = 144
+    Top = 240
+    Width = 393
+    Height = 185
+    ColCount = 1
+    FixedCols = 0
+    RowCount = 1
+    FixedRows = 0
+    Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goEditing, goFixedRowDefAlign]
+    TabOrder = 3
+  end
+  object MainMenu1: TMainMenu
+    Left = 672
+    Top = 24
+    object Procedimientos1: TMenuItem
+      Caption = 'Procedimientos'
+      object setDimension1: TMenuItem
+        Caption = 'Cargar Dimensi'#243'n'
+        OnClick = setDimension1Click
+      end
+      object setMatrix1: TMenuItem
+        Caption = 'Cargar Matr'#237'z'
+        OnClick = setMatrix1Click
+      end
+      object getMatrix1: TMenuItem
+        Caption = 'Descargar Matr'#237'z'
+        OnClick = getMatrix1Click
+      end
+      object addRow1: TMenuItem
+        Caption = 'A'#241'adir Fila'
+        OnClick = addRow1Click
+      end
+      object addCol1: TMenuItem
+        Caption = 'A'#241'adir Columna'
+        OnClick = addCol1Click
+      end
+      object cargarNulo1: TMenuItem
+        Caption = 'Cargar Nulo'
+        OnClick = cargarNulo1Click
+      end
+      object CargarTrianguloInferior1: TMenuItem
+        Caption = 'Cargar Triangulo Inferior'
+        OnClick = CargarTrianguloInferior1Click
+      end
+      object CargarTriangulo1: TMenuItem
+        Caption = 'Cargar Triangulo'
+        OnClick = CargarTriangulo1Click
+      end
+    end
+    object Funciones1: TMenuItem
+      Caption = 'Funciones'
+      object isSymetric1: TMenuItem
+        Caption = 'Simetria'
+        OnClick = isSymetric1Click
+      end
+    end
+    object Operaciones1: TMenuItem
+      Caption = 'Operaciones'
+      object Cargar1: TMenuItem
+        Caption = 'Cargar'
+        object setX0: TMenuItem
+          Caption = 'X0'
+          OnClick = setX0Click
+        end
+        object setX1: TMenuItem
+          Caption = 'X1'
+          OnClick = setX1Click
+        end
+      end
+      object Descargar1: TMenuItem
+        Caption = 'Descargar'
+        object getX0: TMenuItem
+          Caption = 'X0'
+          OnClick = getX0Click
+        end
+        object getX1: TMenuItem
+          Caption = 'X1'
+          OnClick = getX1Click
+        end
+      end
+      object Suma1: TMenuItem
+        Caption = 'Suma'
+        OnClick = Suma1Click
+      end
+      object Resta1: TMenuItem
+        Caption = 'Resta'
+      end
+      object Producto1: TMenuItem
+        Caption = 'Producto'
+      end
+    end
+  end
+end
